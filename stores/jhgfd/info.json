@@ -1,5 +1,5 @@
 {
-  "_version": 1792875268718,
+  "_version": 1798399606566,
   "data": {
     "id": "270001",
     "merchant_id": "270001",
@@ -243,7 +243,7 @@
           "persona": "luxury",
           "button_style": "bubble",
           "avatar_style": "halo",
-          "accent_color": "#FDA4AF"
+          "accent_color": "#BE123C"
         },
         "theme_selection": {
           "light": "dragonfire_ruby",
@@ -256,14 +256,14 @@
         "version": "4.0",
         "theme_version": "4.0",
         "theme_name": "dragonfire_ruby",
-        "default_theme_mode": "dark",
+        "default_theme_mode": "light",
         "store_identity": {
           "store_name": "منتجات أطفال رضع عصري #236",
           "slogan": "وجهتك الأولى لأرقى المنتجات والخدمات",
           "welcome_message": "أهلاً بكم في متجرنا! نتمنى لكم تجربة تسوق ممتعة.",
           "currency_symbol": "YER",
-          "logo": "https://cdn.jsdelivr.net/gh/nalshi/Nynnl@7347f03800562378aaa7981fc67201ec33945413/images/jhgfd/store-logo-b36b45b458da5ef9641e9f038edba22c500c581f81cf9342339ee129f8fbf7e4.webp",
-          "logo_url": "https://cdn.jsdelivr.net/gh/nalshi/Nynnl@7347f03800562378aaa7981fc67201ec33945413/images/jhgfd/store-logo-b36b45b458da5ef9641e9f038edba22c500c581f81cf9342339ee129f8fbf7e4.webp",
+          "logo": "",
+          "logo_url": "",
           "favicon": "",
           "announcement_bar": {
             "enabled": true,
@@ -737,14 +737,14 @@
           },
           "top_bar": {
             "show_logo_icon": true,
-            "logo_icon": "fa-gem",
+            "logo_icon": "fa-store",
             "show_dark_mode_btn": true,
             "show_profile_btn": true,
             "show_search_btn": true,
             "navbar_style": "floating"
           }
         },
-        "updated_at": 1792513888282
+        "updated_at": 1798399606190
       }
     }
   }
