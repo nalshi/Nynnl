@@ -1,5 +1,5 @@
 {
-  "_version": 1798580118257,
+  "_version": 1798753877001,
   "data": {
     "id": "270001",
     "merchant_id": "270001",
@@ -242,7 +242,7 @@
           "persona": "luxury",
           "button_style": "bubble",
           "avatar_style": "halo",
-          "accent_color": "#BE123C"
+          "accent_color": "#FDA4AF"
         },
         "theme_selection": {
           "light": "dragonfire_ruby",
@@ -255,7 +255,7 @@
         "version": "4.0",
         "theme_version": "4.0",
         "theme_name": "dragonfire_ruby",
-        "default_theme_mode": "light",
+        "default_theme_mode": "dark",
         "store_identity": {
           "store_name": "منتجات أطفال رضع عصري #236",
           "slogan": "وجهتك الأولى لأرقى المنتجات والخدمات",
@@ -743,7 +743,7 @@
             "navbar_style": "floating"
           }
         },
-        "updated_at": 1798399606190
+        "updated_at": 1798753876618
       }
     }
   }
