@@ -5,7 +5,7 @@
     "persona": "luxury",
     "button_style": "bubble",
     "avatar_style": "halo",
-    "accent_color": "#FB7185"
+    "accent_color": "#BE123C"
   },
   "theme_selection": {
     "light": "dragonfire_ruby",
@@ -18,7 +18,7 @@
   "version": "4.0",
   "theme_version": "4.0",
   "theme_name": "dragonfire_ruby",
-  "default_theme_mode": "dark",
+  "default_theme_mode": "light",
   "store_identity": {
     "store_name": "منتجات أطفال رضع عصري #236",
     "slogan": "وجهتك الأولى لأرقى المنتجات والخدمات",
@@ -36,7 +36,7 @@
       "style": "solid",
       "size": "normal",
       "show_icon": false,
-      "dismissible": true
+      "dismissible": false
     }
   },
   "products_settings": {
@@ -511,5 +511,5 @@
       "navbar_style": "floating"
     }
   },
-  "updated_at": 1798760426171
+  "updated_at": 1798760506948
 }
